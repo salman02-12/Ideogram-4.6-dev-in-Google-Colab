@@ -7,7 +7,7 @@ This repository provides a ready-to-use Google Colab notebook for running **Ideo
 **🚀 Run in Colab:** [Open Google Colab Notebook](https://colab.research.google.com/drive/1YU_p1_rI_kdQ1znlSDjAolBbnulHSCit?usp=sharing)
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/salman02-12/Ideogram-4.6-dev-in-Google-Colab/blob/main/Ideogram_4_6_dev_CoinNoin.ipynb)
-[![Get Pro](https://img.shields.io/badge/Get%20Pro-PayPal-blue?logo=paypal)](https://www.paypal.com/ncp/payment/soon)
+[![Get Pro](https://img.shields.io/badge/Get%20Pro-PayPal-blue?logo=paypal)](https://www.paypal.com/ncp/payment/YTKXEWH62T6MC)
 
 ---
 <img src="./thumbnail.png" width="100%" />
